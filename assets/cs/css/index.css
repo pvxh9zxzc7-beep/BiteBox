@@ -102,8 +102,25 @@ main h2 {
   background-color: #a4161a;
 }
 
-/* Features cards */
+.featured{
+  display: grid;
+  place-items: center;
+}
+
+.container{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
 .feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 180px;
   background-color: #ffffff;
   border: 1px solid #ead8c8;
   border-radius: 10px;
@@ -112,7 +129,10 @@ main h2 {
 }
 
 .feature-card img {
-  margin: 0 auto 10px;
+  width: 100%;
+  height: 129px;
+  object-fit: cover;
+  margin-bottom: 10px;
   border-radius: 8px;
 }
 
@@ -120,20 +140,20 @@ main h2 {
   font-size: 17px;
 }
 
-/* About section */
-.About {
-  max-width: 1100px;
-  margin: 32px auto;
-  padding: 24px;
-  background-color: #ffffff;
-  border: 1px solid #ead8c8;
-  border-radius: 10px;
+h2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
 }
 
-.About p {
-  color: #5c4f46;
-  font-size: 16px;
+p{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
 }
+
 
 /* Dish cards */
 .dish-card {
@@ -349,4 +369,4 @@ footer hr {
   margin: 18px auto;
   border: none;
   border-top:
-
+}
