@@ -364,9 +364,9 @@ footer a img {
   margin-top: 10px;
 }
 
-footer hr {
+footer hr{
   max-width: 1100px;
   margin: 18px auto;
   border: none;
-  border-top:
+  border-top: 1px solid #ccc;
 }
