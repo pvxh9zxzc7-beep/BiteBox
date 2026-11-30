@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - BiteBox</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; background-color: #fffaf5; color: #1f1a17;">
+
+  <!-- Top Bar -->
+  <header style="background-color: #ffffff; border-bottom: 1px solid #ead8c8; padding: 12px 20px;">
+    <div style="max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
+      <a href="index.html" style="text-decoration: none;">
+        <img src="assets/images/BiteBox-logo.png" alt="BiteBox logo" width="140" style="display: block;">
+      </a>
+      <nav>
+        <a href="index.html" style="text-decoration: none; color: #1f1a17; font-weight: bold; margin-right: 14px;">Home</a>
+        <a href="menu.html" style="text-decoration: none; color: #1f1a17; font-weight: bold; margin-right: 14px;">Menu</a>
+        <a href="about.html" style="text-decoration: none; color: #1f1a17; font-weight: bold; margin-right: 14px;">About</a>
+        <a href="contact.html" style="text-decoration: none; color: #1f1a17; font-weight: bold;">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Login Card -->
+  <main style="padding: 50px 20px;">
+    <div style="max-width: 380px; margin: 0 auto; background-color: #ffffff; border: 1px solid #ead8c8; border-radius: 10px; padding: 28px;">
+      <h1 style="margin: 0 0 6px 0; font-size: 26px; text-align: center;">Welcome Back</h1>
+      <p style="margin: 0 0 22px 0; font-size: 14px; color: #6b5e55; text-align: center;">Log in to your BiteBox account</p>
+
+      <form action="menu.html" method="get">
+        <div style="margin-bottom: 14px;">
+          <label for="email" style="display: block; font-size: 14px; font-weight: bold; margin-bottom: 6px;">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required style="width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #d6c3b3; border-radius: 6px; font-size: 14px;">
+        </div>
+
+        <div style="margin-bottom: 18px;">
+          <label for="password" style="display: block; font-size: 14px; font-weight: bold; margin-bottom: 6px;">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required style="width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #d6c3b3; border-radius: 6px; font-size: 14px;">
+        </div>
+
+        <button type="submit" style="width: 100%; padding: 11px; background-color: #d62828; color: #ffffff; border: none; border-radius: 6px; font-size: 15px; font-weight: bold; cursor: pointer;">
+          Log In
+        </button>
+      </form>
+
+      <p style="margin: 18px 0 0 0; font-size: 13px; color: #6b5e55; text-align: center;">
+        New to BiteBox? <a href="index.html" style="color: #d62828; font-weight: bold; text-decoration: none;">Create an account</a>
+      </p>
+    </div>
+  </main>
+
+</body>
+</html>

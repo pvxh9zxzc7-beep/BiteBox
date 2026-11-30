@@ -4,182 +4,149 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox</title>
-    <style>
-      body{
-        background-color: blanchedalmond;
-        margin: 0;
-        padding: 0;
-      }
-      ol{
-        background-color: rgb(144, 20, 12);
-        padding: 10px;
-        margin: 10px;
-        border-radius: 10px;
-      }
-
-      .navlink{
-        padding: 8px;
-        margin: 8px;
-        display: inline-block;
-        font-weight: bold;
-      }
-
-      a{
-        text-decoration: none;
-        color: rgb(240, 210, 18);
-      }
-      a:hover{
-        color: rgb(235, 221, 25);
-        font-size: larger;
-      }
-  
-      .cardcontainer{
-        display: flex;
-        flex-wrap: wrap;
-        gap: 20px;
-        justify-content: left;
-        margin: 2%;
-        padding: 5px;
-        padding-left: 15px;
-        padding-top: 30px;
-        padding-bottom: 30px;
-        background-color: rgb(143, 3, 3);
-        box-shadow: 10px 10px 3px black;
-        border: 5px solid rgba(228, 210, 10, 0.973);
-        border-radius: 30px;
-        color: rgb(236, 225, 10);
-        
-
-      }
-      .card{
-        background-color: rgb(239, 190, 13);
-        color: brown;
-        width: 30%;
-        padding: 10px;
-        text-align: center;
-        border-radius: 20px;
-
-      }
-      .cardimg{
-        height: 200px;
-        width: 200px;
-        margin: 2%;
-        border-radius: 30px;
-        box-shadow: 10px 10px 3px black;
-
-      }
-      .catagories{
-        background-color: rgb(239, 190, 13);
-        width: 30%;
-        padding: 10px;
-        list-style-position: inside;
-        border: 5px solid rgb(143, 3, 3);
-        border-radius: 20px;
-        box-shadow: 10px 10px 3px;
-        
-      }
-      .catagories li{
-        padding: 10px;
-        margin: 10px;
-        color: rgb(143, 3, 3);
-        background-color: bisque;
-        font-size: large;
-
-      }
-      .order{
-        background-color: rgb(240, 209, 12);
-        width: 30%;
-        padding: 10px;
-        list-style-position: inside;
-        border: 5px solid rgb(143, 3, 3);
-        border-radius: 20px;
-        box-shadow: 10px 10px 3px;
-      }
-      .order li{
-        padding: 10px;
-        margin: 10px;
-        color: rgb(143, 3, 3);
-        background-color: bisque;
-        font-size: large;
-      }
-    </style>
+    <link rel="stylesheet" href="assets/cs/css/menu.css">
 </head>
 <body>
-<nav>
-  <ol>
+<header>
+ <nav>
+  <img src="assets/images/BiteBox-logo.png" alt="BiteBox logo" width="150">
+   <ol>
      <li class="navlink"><a href="index.html">Home</a></li>
      <li class="navlink"><a href="menu.html">Menu</a></li>
      <li class="navlink"><a href="about.html">About</a></li>
      <li class="navlink"><a href="contact.html">Contact</a></li>
      <li class="navlink"><a href="login.html">login</a></li>
-  </ol>
+   </ol>
   </nav>
-  
-  <h2>Our Popular Dishes</h2>
-  <div class="cardcontainer">
-    
-    <div class="card">
-      <img class="cardimg" src="assets/images/burger.jpg" alt="burger">
-      <h1>Burger</h1>
-      <p>classic cheeseburger with fresh veggies and classic sauce.</p>
-      <h3>price: 130₹</h3>
-      <button> Add To Card </button>
-      </div>
-        <div class="card">
-          <img class="cardimg" src="assets/images/fries.jpg" alt="french fries">
-           <h1>French Fries</h1>
-          <p>Fries made with fresh earthy potatos, it's crispy,fresh,and tasty.</p>
-          <h3>price: 130₹</h3>
-          <button> Add To Card </button>
-       </div>
-      <div class="card">
-        <img class="cardimg" src="assets/images/pasta.jpg" alt="pasta">
-          <h1>Pasta</h1>
-          <p>Creamy seafood rigatnoi packed with prawns,mussels, and calamari comfort food at its finest.</p>
-          <h3>price: 299₹</h3>
-          <button> Add To Card </button>
-      </div>
-      <div class="card">
-        <img class="cardimg" src="assets/images/pizza.jpg" alt="pizza">
-        <h1>Pizza</h1>
-        <p>freshly baked cheesy pizza loaded with crunchy capsicum, onions, and zesty pizza sauce.</p>
-        <h3>price: 199₹</h3>
-        <button> Add To Card </button>
-      </div>
-      <div class="card">
-        <img class="cardimg" src="assets/images/sandwitces.jpg" alt="sandwiches">
-        <h1>Sandwiches</h1>
-        <p>Hearty multigrain sandwich stacked with fresh veggies, melted cheese, and signature sauces.</p>
-        <h3>price: 150₹</h3>
-        <button> Add To Card </button>
-      </div>
-      <div class="card">
-        <img class="cardimg" src="assets/images/brownie.jpg" alt="brownie">
-        <h1>Brownie</h1>
-        <p>Fudgy Chocolate brownie with milk chocolate drizzel and vanilla IceCream, stacked with pure dose of happiness.</p>
-        <h3>price: 230₹</h3>
-        <button> Add To Card </button>
-      </div>
-     
-  </div>
-  
-  <h2>Food categories</h2>
-     <ul class="catagories">
-      <li>burger</li>
-      <li>french fries</li>
-      <li>pasta</li>
-      <li>pizza</li>
-      <li>sandwiches</li>
-      <li>Brownie</li>
-     </ul>
+  </header>
 
-  <h2>How to place an Order</h2>   
-    <ol class="order">
-      <li>Select Your favourite food.</li>
-      <li>Add the item to your cart.</li>
-      <li>Confirm your order.</li>
-      <li>Enjoy your meal.</li>
-    </ol>
+   <!--Menu hero section-->
+  <section id="menu-hero" class="menu-hero">
+    <h1>Explore Our Delicious Menu</h1>
+
+    <p>Discover freshly prepared pizzas, burgers, pasta,
+       biryani, desserts and many more delicious dishes
+       made with premium ingredients.
+    </p>
+  </section>
+
+
+<section id="categories" class="categories">
+    <h2 class="section-title">Browse Categories</h2>
+
+    <div class="category-list">
+        <article class="category-card">
+            <img src="assets/images/pizza.jpg" alt="Pizza"   
+             width="120" height="120">
+            <h3>Pizza</h3>
+        </article>
+
+        <article class="category-card">
+            <img src="assets/images/burger.jpg" alt="Burger" 
+            width="120" height="120">
+            <h3>Burger</h3>
+        </article>
+
+                <article class="category-card">
+            <img src="assets/images/pasta.jpg" width="120" 
+            height="120">
+            <h3>Pasta</h3>
+        </article>
+
+        <article class="category-card">
+            <img src="assets/images/sandwitces.jpg" width="120" 
+            height="120">
+            <h3>Biryani</h3>
+        </article>
+
+        <article class="category-card">
+            <img src="assets/images/brownie.jpg" alt="Desserts" 
+             width="120"
+             height="120">
+            <h3>Desserts</h3>
+        </article>
+    </div>
+</section>
+
+<section id="menu-items" class="menu-items">
+   <h2 class="section-title">Our Menu</h2>
+   <div class="menu-grid">
+      <!-- Menu Item 1 -->
+       <article class="menu-card">
+           <img src="assets/images/pizza.jpg"  width="220">
+            <h3>Margherita Pizza</h3>
+            <p> ⭐⭐⭐⭐ <small>(120)</small> </p>
+            <p> <strong>₹249</strong></p>
+            <button> Add to Cart </button>
+        </article>
+
+        <!-- Menu Item 2 -->
+        <article class="menu-card">
+            <img src="assets/images/burger.jpg" width="220">
+            <h3>Cheese Burger</h3>
+            <p>⭐⭐⭐⭐⭐<small>(98)</small></p>
+            <p> <strong> ₹199 </strong> </p>
+               <button> Add to Cart </button>
+        </article>
+
+
+<!-- Menu Item 3 -->
+        <article class="menu-card">
+            <img src="assets/images/pasta.jpg" width="220">
+            <h3>Creamy Alfredo Pasta</h3>
+            <p>⭐⭐⭐⭐⭐ <small> (85) </small>
+            </p>
+            <p> <strong>₹229</strong> </p>
+            <button> Add to Cart  </button>
+        </article>
+
+        
+<!-- Menu Item 4 -->
+        <article class="menu-card">
+            <img src="assets/images/fries.jpg" width="220">
+            <h3>Fries</h3>
+            <p> ⭐⭐⭐⭐⭐ <small>(110)</small> </p>
+            <p> <strong>₹279</strong> </p>
+            <button> Add to Cart </button>
+        </article>
+
+          <!-- Menu Item 5 -->
+        <article class="menu-card">
+            <img src="assets/images/brownie.jpg" width="220">
+            <h3>Brownie</h3>
+            <p> ⭐⭐⭐⭐⭐ <small>(75)</small> </p>
+            <p> <strong>₹149</strong> </p>
+            <button> Add to Cart </button>
+        </article>
+
+
+<!-- Menu Item 6 -->
+        <article class="menu-card">
+            <img src="assets/images/sandwitces.jpg" width="220">
+            <h3>Veg Club Sandwich</h3>
+            <p>⭐⭐⭐⭐<small>(60)</small> </p>
+            <p> <strong>₹179</strong> </p>
+            <button> Add to Cart </button>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="offer">
+    <div class="offer-content">
+        <h2>Today's Special Offer!</h2>
+        <p>Get <strong>20% OFF</strong> on all orders above
+        <strong>₹499</strong>
+        </p>
+        <p> Use Code: <strong>BITE20</strong> </p>
+        <a href="menu.html"> Order Now </a>
+    </div>
+
+    <div class="offer-image">
+        <img src="assets/images/offer-pic.png" width="320">
+    </div>
+</section>
 
   
 </body>

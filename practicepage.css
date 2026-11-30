@@ -1,0 +1,138 @@
+ body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* Soft light blue-grey background */
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+}
+
+/* Top Navigation Bar */
+nav {
+    background-color: #0f172a; /* Deep Navy Blue */
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    color: #22c55e; /* Cricket Turf Green */
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links a {
+    color: #f8fafc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #22c55e;
+}
+
+/* Main Container & Heading */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #0f172a;
+    margin-bottom: 25px;
+    border-left: 5px solid #22c55e;
+    padding-left: 12px;
+}
+
+/* 3-Column Card Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Individual Player Card */
+.card {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #22c55e;
+}
+
+/* Player Image Container */
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #0f172a;
+    border: 3px solid #22c55e;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+   margin: 10px 0 8px;
+   font-size: 20px;
+   color: #0f172a;
+}
+
+.card p {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.role {
+    font-weight: bold;
+    color: #16a34a;
+    font-size: 14px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* Button at the bottom of the card */
+.btn {
+    background-color: #0f172a;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.btn:hover {
+    background-color: #22c55e;
+    color: #0f172a;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 800px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+        .grid {
+        grid-template-columns: 1fr;
+    }
+}

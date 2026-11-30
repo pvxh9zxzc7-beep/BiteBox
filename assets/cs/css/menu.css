@@ -1,0 +1,244 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  color: #e0d910;
+  background-color: rgb(91, 8, 8);
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+
+header {
+  background-color: rgb(125, 48, 48);
+  border-bottom: 1px solid rgba(224, 217, 16, 0.28);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+nav ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navlink a {
+  text-decoration: none;
+  color: #e0d910;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.navlink a:hover {
+  color: rgb(125, 48, 48);
+  background-color: #e0d910;
+}
+
+
+.menu-hero {
+  max-width: 1120px;
+  margin: 32px auto 24px;
+  padding: 40px 24px;
+  text-align: center;
+  background-color: rgb(125, 48, 48);
+  border: 1px solid rgba(224, 217, 16, 0.25);
+  border-radius: 16px;
+}
+
+.menu-hero h1 {
+  margin: 0 0 12px;
+  font-size: 36px;
+  color: #e0d910;
+}
+
+.menu-hero p {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: rgba(224, 217, 16, 0.9);
+}
+
+
+.categories,
+.menu-items,
+.offer {
+  max-width: 1120px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+}
+
+.section-title {
+  margin: 0 0 20px;
+  font-size: 24px;
+  color: #e0d910;
+}
+
+
+.category-list {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.category-card {
+  flex: 1 1 150px;
+  min-width: 140px;
+  background-color: rgb(125, 48, 48);
+  border: 1px solid rgba(224, 217, 16, 0.25);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.category-card:hover {
+  border-color: #e0d910;
+}
+
+.category-card img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+}
+
+.category-card h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #e0d910;
+}
+
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.menu-card {
+  background-color: rgb(125, 48, 48);
+  border: 1px solid rgba(224, 217, 16, 0.25);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.menu-card h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #e0d910;
+}
+
+.menu-card p {
+  margin: 0 0 8px;
+  font-size: 15px;
+  color: rgba(224, 217, 16, 0.9);
+}
+
+.menu-card p strong {
+  font-size: 18px;
+  color: #e0d910;
+}
+
+.menu-card button {
+  margin-top: auto;
+  padding: 10px 16px;
+  background-color: #e0d910;
+  color: rgb(125, 48, 48);
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.menu-card button:hover {
+  background-color: #ebe538;
+}
+
+
+.offer {
+  background-color: rgb(110, 40, 40);
+  border: 1px solid rgba(224, 217, 16, 0.3);
+  color: #e0d910;
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.offer h2 {
+  font-size: 26px;
+  color: #e0d910;
+  margin: 0 0 8px;
+}
+
+.offer p {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: rgba(224, 217, 16, 0.92);
+}
+
+.offer a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 11px 22px;
+  background-color: #e0d910;
+  color: rgb(110, 40, 40);
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.offer a:hover {
+  background-color: #ebe538;
+}
+
+.offer img {
+  width: 240px;
+  border-radius: 12px;
+}

@@ -1,0 +1,51 @@
+/* universal selector - select all element of web page */
+*{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: cornsilk;    
+}
+/* tag selector- select all mention elements */
+h1{
+    text-align: center;
+    color:rgb(237, 135, 155);
+}
+/* class selectors * selects elements with class attributes */
+.info{
+    text-decoration: line-through;
+}
+/* id selectors- selects elements with id attributes */
+#intro{
+    color:rgb(237, 135, 155);
+}
+/* descendent selector- */
+ul .list-iteam{
+    background-color:rosybrown;
+    margin: 10px;
+    padding: 10px;
+}
+/* attribtes selector */
+[class="btn"],[type=date]{
+    background-color: rosybrown;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+}
+/* psuedoclass selector- */
+button:hover{
+    background-color:indianred;
+    cursor: crosshair;
+}
+/* ul li:nth-child(even){
+    text-align: center;
+} */
+ ul li:first-child{
+    text-align:center
+ }
+/* general sibling selector- */
+h1~p{
+    text-transform: uppercase;
+}
+/* adjesent sibling selector */
+h1+p{
+    background-color:salmon;
+}
+
