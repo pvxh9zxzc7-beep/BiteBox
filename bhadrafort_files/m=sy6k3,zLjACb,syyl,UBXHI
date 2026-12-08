@@ -1,0 +1,12 @@
+loaded_h_0(function(_){var window=this;
+_.b5t=_.x("zLjACb",[]);
+_.v("zLjACb");
+var uNv=class extends _.CYe{constructor(){super("aimNavigateToZeroState")}};var vNv=class extends _.ft{static Sa(){return{}}constructor(a){super(a.Oa)}ka(a){_.Kw(a.mb.el());(a=document.querySelector('[data-xid="m3fCN"]')??document.querySelector('[jsname="LNItVb"]'))?a.dispatchEvent(new _.sNv):document.querySelector('[data-xid="Lr04i"]')?.dispatchEvent(new _.sNv)}oa(a){_.Kw(a.mb.el());document.querySelector('[data-xid="Lr04i"]')?.dispatchEvent(new uNv)}};vNv.prototype.$wa$JqmUue=function(){return this.oa};vNv.prototype.$wa$ez1Xib=function(){return this.ka};_.lt(_.b5t,vNv);
+_.w();
+_.Hbc=_.x("UBXHI",[]);
+_.v("UBXHI");
+var Jbc=function(a){var b=Array.from(a.ka.values());b.sort((c,d)=>c.distance-d.distance);for(let c of b)Ibc(a,c.vMc,c.src)},Ibc=function(a,b,c){a.xi&&(a.xi.unobserve(b),a.ka.delete(b));_.Gbc(_.Ebc(),b,c,(d,e)=>{d.src=e})},Kbc=class{constructor(){this.ka=new Map;this.xi=null;if(_.Cbc)try{this.xi=new IntersectionObserver(a=>{for(let c of a){let d=this.ka.get(c.target);if(d){a=c.boundingClientRect;var b=c.rootBounds;let e=b?b.top:0;b=b?b.bottom:window.innerHeight||0;d.distance=a.bottom<e?(e-a.bottom)*
+2:a.top>b?a.top-b:0}}Jbc(this)},{rootMargin:"0px",threshold:[0]})}catch(a){}}};_.Lbc=class extends _.ft{constructor(a){super(a.Oa);this.loaded=!1;this.root=this.getRoot()}ka(){if(!this.loaded){var a=this.root.getData("src").ka();if(a){if(a!==this.root.ud("src")){var b=this.root.el();Kbc.instance||(Kbc.instance=new Kbc);var c=Kbc.instance;c.xi?c.ka.has(b)?c.ka.get(b).src=a:(c.ka.set(b,{vMc:b,src:a,distance:Infinity}),c.xi.observe(b)):Ibc(c,b,a)}this.root.setData("src",null)}this.loaded=!0}}};_.Lbc.prototype.$wa$QT8fkf=function(){return this.ka};_.lt(_.Hbc,_.Lbc);
+_.w();
+});
+// Google Inc.

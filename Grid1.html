@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid blocks</title>
+    <style>
+        body {
+  margin: 40px;
+}
+.grid-container {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr) );
+    background-color: #fff;
+    color: #444;
+  }
+
+  .div {
+    background-color: #444;
+    color: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    font-size: 150%;
+
+  }
+
+.A{
+  grid-column: auto /span 2;
+}
+
+.K{
+  grid-column: auto /span 3;
+}
+
+.G{
+  grid-column: auto /span 2;
+  grid-row: auto /span 2;
+}
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="div A">A</div>
+        <div class="div B">B</div>
+        <div class="div C">C</div>
+        <div class="div D">D</div>
+        <div class="div E">E</div>
+        <div class="div F">F</div>
+        <div class="div G">G</div>
+        <div class="div H">H</div>
+        <div class="div I">I</div>
+        <div class="div J">J</div>
+        <div class="div K">K</div>
+        <div class="div L">L</div>
+        <div class="div M">M</div>
+    </div>
+</body>
+</html>

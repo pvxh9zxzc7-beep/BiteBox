@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f3f4f6;
+        }
+        .card{
+            width: 320px;
+            height: 480px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            position: relative;
+        }
+        .card-header{
+            height: 110px;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .logo{
+            height: 65px;
+            width: auto;
+        }
+        .card-body{
+            height: 370px;
+            background-color: #d4e815;
+            position: relative;
+            overflow: hidden;
+        }
+        .blue-banner{
+            height: 215px;
+            background-color: #0033cc;
+            text-align: center;
+            padding-top: 22px;
+            box-sizing: border-box;
+            position: relative;
+        }
+        .yellow-banner{
+            height: 230px;
+            background-color: #d4e815;
+            
+        }
+        .white-triangle{
+            width: 0;
+            height: 0;
+            /* background-color: white; */
+            position: absolute;
+            bottom: 0;
+            /* top: -185px; */
+            right: 0;
+            /* left: -15; */
+            /* transform: rotate(38deg); */
+
+            border-top: 215px solid transparent;
+            /* border-bottom: 100px solid white; */
+            border-right: 215px solid white;
+        }
+        .salary{
+            color: #e6ff00;
+            font-size: 36px;
+            font-weight: bold;
+            margin: 8px;
+        }
+        .role{
+            color: white;
+            font-size: 19px;
+            font-weight: bold;
+            line-height: 1.3;
+        }
+        .student-name{
+            position: absolute;
+            bottom: 92px;
+            left: 20px;
+            color: #111;
+            font-size: 13px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .candidate-photo{
+            position: absolute;
+            bottom: 0;
+            right: 5px;
+            width: 165px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <img src="assets/icons/google-logo.png" alt="Company Logo" class="logo">
+        </div>
+
+        <div class="card-body">
+
+          <div class="blue-banner">
+            <div class="salary">₹10 LPA</div>
+            <div class="role">
+                Junior Software<br>Engineer
+            </div>
+          </div>  
+
+            <div class="yellow-banner"></div>
+
+            <div class="white-triangle"></div>
+        
+            <div class="student-name">Himani Parmar</div>
+
+            <img src="assets/images/headshot.png" alt="photo" class="candidate-photo">
+        </div>
+    </div>
+</body>
+</html>
